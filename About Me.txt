@@ -1,0 +1,9 @@
+Lalaine LLose
+
+Abstraction is showing what the user needs and 
+hiding how it works inside. 
+
+In programming, abstraction is implemented using an
+abstract parent class and @abstractmethod decorator
+
+
