@@ -1,0 +1,3 @@
+Lalaine LLose
+
+Abstraction is showing what the user needs and hiding how it works inside. 
